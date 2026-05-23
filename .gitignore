@@ -1,0 +1,61 @@
+# =========================
+# PYTHON
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# VIRTUAL ENVIRONMENT
+# =========================
+backend/venv/
+venv/
+
+# =========================
+# ENV FILES
+# =========================
+.env
+*.env
+
+# =========================
+# DJANGO
+# =========================
+backend/db.sqlite3
+backend/media/
+backend/staticfiles/
+
+# =========================
+# MIGRATION CACHE
+# =========================
+**/__pycache__/
+
+# =========================
+# DATASETS / RASTER FILES
+# =========================
+backend/datasets/
+*.tif
+*.tiff
+
+# =========================
+# EARTH ENGINE / SECRETS
+# =========================
+*.json
+credentials*
+service-account*
+secret*
+
+# =========================
+# VS CODE
+# =========================
+.vscode/
+
+# =========================
+# LOG FILES
+# =========================
+*.log
+
+# =========================
+# OS FILES
+# =========================
+.DS_Store
+Thumbs.db
